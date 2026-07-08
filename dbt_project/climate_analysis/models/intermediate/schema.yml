@@ -1,0 +1,55 @@
+version: 2
+
+models:
+  - name: int_classification_country
+    description: "Combined country-level data: CO2 emissions, temperature anomalies, and income classification. Each row represents a country in a specific year."
+    columns:
+      - name: country
+        description: "Country name."
+        tests:
+          - not_null
+      - name: year
+        description: "Year of the record."
+        tests:
+          - not_null
+      - name: emissions_total
+        description: "Total annual CO2 emissions in tonnes."
+      - name: temperature_anomaly
+        description: "Annual temperature anomaly value."
+      - name: classification
+        description: "Income group classification from World Bank."
+    tests:
+      - unique:
+          column_name: "country || '-' || year"
+
+  - name: int_renewable_emissions
+    description: "Combined data: CO2 emissions and renewable energy share per country per year."
+    columns:
+      - name: country
+        description: "Country name."
+        tests:
+          - not_null
+      - name: year
+        description: "Year of the record."
+        tests:
+          - not_null
+      - name: emissions_total
+        description: "Total annual CO2 emissions in tonnes."
+      - name: renewables_share_elec
+        description: "Share of electricity from renewables (%)."
+    tests:
+      - unique:
+          column_name: "country || '-' || year"
+
+  - name: int_temperature_co2
+    description: "Global annual average temperature anomaly and total CO2 emissions."
+    columns:
+      - name: year
+        description: "Year of the record."
+        tests:
+          - not_null
+          - unique
+      - name: avg_temperature
+        description: "Average global temperature anomaly for the year."
+      - name: total_emissions
+        description: "Total global CO2 emissions for the year."

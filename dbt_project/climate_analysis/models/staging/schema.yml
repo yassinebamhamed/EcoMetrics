@@ -1,0 +1,73 @@
+version: 2
+models:
+  - name: stg_country_classification
+    description: "Cleaned country income classification from OWID, filtered from 1950. Each row represents a country in a specific year."
+    columns:
+      - name: country
+        description: "Country name"
+        tests:
+          - not_null
+      - name: iso_code
+        description: "ISO 3166-1 alpha-3 country code."
+      - name: year
+        description: "Year of the classification record."
+        tests:
+          - not_null
+      - name: classification
+        description: "Income group classification (e.g., High-income countries, Low-income countries)."
+    tests:
+      - unique:
+          column_name:  "country || '-' || year"
+
+  - name: stg_owid_co2
+    description:  "Cleaned annual CO2 emissions per country, filtered from 1950 onwards. Each row represents a country in a specific year."
+    columns:
+      - name: country
+        description: "Country name"
+        tests:
+          - not_null
+      - name: iso_code
+        description: "ISO 3166-1 alpha-3 country code."
+      - name: year
+        description: "Year of the emission record."
+        tests:
+          - not_null
+      - name: emissions_total
+        description: "Total annual CO2 emissions in tonnes."
+    tests:
+      - unique:
+          column_name: "country || '-' || year"    
+
+  - name: stg_owid_energy
+    description: "Cleaned energy data (renewables, fossil, electricity, emissions) from OWID, filtered from 1950."
+    columns:
+      - name: country
+        description: "Country name."
+        tests:
+          - not_null
+      - name: iso_code
+        description: "ISO 3166-1 alpha-3 country code."
+      - name: year
+        description: "Year of the record."
+        tests:
+          - not_null
+    tests:
+      - unique:
+          column_name: "country || '-' || year"    
+
+  - name: stg_temperature_anomalies
+    description: "Cleaned annual temperature anomalies per country, filtered from 1950."
+    columns:
+      - name: country
+        description: "Country name."
+        tests:
+          - not_null
+      - name: iso_code
+        description: "ISO 3166-1 alpha-3 country code."
+      - name: year
+        description: "Year of the record."
+        tests:
+          - not_null
+    tests:
+      - unique:
+          column_name: "country || '-' || year"

@@ -1,0 +1,6 @@
+climate_analysis:
+  outputs:
+    dev:
+      type: duckdb
+      path: "C:\\Users\\hp\\Desktop\\climate-analysis-project\\data\\climate_analysis.duckdb"
+  target: dev

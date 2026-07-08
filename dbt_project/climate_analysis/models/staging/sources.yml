@@ -1,0 +1,16 @@
+version: 2
+
+sources:
+  - name: climate_raw
+    description: "Raw global climate, CO2 emissions, and energy data sourced from Our World in Data (OWID) for environmental analysis."
+    database: climate_analysis
+    schema: raw
+    tables:
+      - name: annual_temperature_anomalies
+        description: "Raw global monthly temperature anomalies from OWID."
+      - name: owid_annual_co2_emissions
+        description: "Raw annual CO2 emissions per country from OWID."
+      - name: renewable_energy_raw
+        description: "Raw renewable energy data from OWID."
+      - name: country_classification_raw
+        description: "Raw country classification data from OWID."

@@ -1,0 +1,71 @@
+version: 2
+
+models:
+  - name: mart_global_climate_trends
+    description: "Global annual average temperature anomaly and total CO2 emissions."
+    columns:
+      - name: year
+        description: "Year of the record."
+        tests:
+          - not_null
+          - unique
+      - name: avg_temperature
+        description: "Average global temperature anomaly for the year."
+      - name: total_emissions
+        description: "Total global CO2 emissions for the year."
+
+  - name: marts_emissions_by_country
+    description: "Total CO2 emissions since 1950 per country with latest income classification."
+    columns:
+      - name: country
+        description: "Country name."
+        tests:
+          - not_null
+          - unique
+      - name: latest_income_group
+        description: "Most recent World Bank income classification for the country."
+      - name: total_emissions_since_1950
+        description: "Total CO2 emissions in tonnes from 1950 onwards."
+
+  - name: marts_global_renewable_share
+    description: "Global annual average renewable electricity share."
+    columns:
+      - name: year
+        description: "Year of the record."
+        tests:
+          - not_null
+          - unique
+      - name: avg_renewables_share_elec
+        description: "Average global share of electricity from renewables (%)."
+
+  - name: marts_renewable_impact_by_country
+    description: "Annual CO2 emissions and renewable electricity share per country, filtered from 1950."
+    columns:
+      - name: country
+        description: "Country name."
+        tests:
+          - not_null
+      - name: year
+        description: "Year of the record."
+        tests:
+          - not_null
+      - name: emissions_total
+        description: "Total annual CO2 emissions in tonnes."
+      - name: renewables_share_elec
+        description: "Share of electricity from renewables (%)."
+    tests:
+      - unique:
+          column_name: "country || '-' || year"
+
+  - name: marts_temperature_by_country
+    description: "Average temperature anomaly since 1950 per country with latest income classification."
+    columns:
+      - name: country
+        description: "Country name."
+        tests:
+          - not_null
+          - unique
+      - name: latest_income_group
+        description: "Most recent World Bank income classification for the country."
+      - name: avg_temperature_since_1950
+        description: "Average annual temperature anomaly from 1950 onwards."

@@ -1,0 +1,216 @@
+country,latest_income_group,total_emissions_since_1950
+United States,High-income countries,345245071700.0
+China,Upper-middle-income countries,282894716844.0
+Russia,High-income countries,116542845180.0
+Germany,High-income countries,66455661640.0
+Japan,High-income countries,65597832294.0
+India,Lower-middle-income countries,64134929494.0
+United Kingdom,High-income countries,40768589870.0
+Canada,High-income countries,31292046650.0
+Ukraine,Upper-middle-income countries,29249189900.0
+France,High-income countries,28365664570.0
+Italy,High-income countries,24355881996.0
+Poland,High-income countries,23589655426.0
+South Africa,Upper-middle-income countries,21395056608.0
+Iran,Upper-middle-income countries,21009780904.2
+Mexico,Upper-middle-income countries,20718540256.0
+South Korea,High-income countries,20693786565.0
+Saudi Arabia,High-income countries,18899309785.0
+Australia,High-income countries,18563376346.0
+Brazil,Upper-middle-income countries,17902846384.0
+Indonesia,Upper-middle-income countries,16846941376.0
+Spain,High-income countries,14566805200.0
+Kazakhstan,Upper-middle-income countries,14256778368.0
+Turkey,Upper-middle-income countries,12713204189.0
+Netherlands,High-income countries,10437739516.0
+Taiwan,High-income countries,9937813534.5
+Czechia,High-income countries,9640212282.0
+Argentina,Upper-middle-income countries,8639581354.0
+Thailand,Upper-middle-income countries,8307744284.0
+Belgium,High-income countries,8280221574.0
+Romania,High-income countries,8163721542.0
+Venezuela,,7658833204.0
+Egypt,Lower-middle-income countries,7407031520.0
+Malaysia,Upper-middle-income countries,6976985753.0
+Uzbekistan,Lower-middle-income countries,6487964564.0
+United Arab Emirates,High-income countries,5824239778.0
+Pakistan,Lower-middle-income countries,5736803246.0
+Vietnam,Lower-middle-income countries,5529866483.0
+Algeria,Upper-middle-income countries,5469271758.6
+North Korea,Low-income countries,5335767773.0
+Iraq,Upper-middle-income countries,5221551537.8
+Belarus,Upper-middle-income countries,4898872236.0
+Nigeria,Lower-middle-income countries,4681110717.2
+Hungary,High-income countries,4428828644.0
+Greece,High-income countries,4238661762.2
+Sweden,High-income countries,4226517646.0
+Austria,High-income countries,4092440188.0
+Philippines,Lower-middle-income countries,3980437314.0
+Bulgaria,High-income countries,3872343838.0
+Kuwait,High-income countries,3865319676.0
+Colombia,Upper-middle-income countries,3721819496.0
+Denmark,High-income countries,3526104900.0
+Finland,High-income countries,3207679522.0
+Slovakia,High-income countries,3163303842.0
+Chile,High-income countries,3044358675.0
+Serbia,Upper-middle-income countries,2810822336.0
+Switzerland,High-income countries,2695092825.0
+Turkmenistan,Upper-middle-income countries,2655408891.0
+Israel,High-income countries,2606044285.8
+Qatar,High-income countries,2590619794.9700003
+Portugal,High-income countries,2562841089.5
+Azerbaijan,Upper-middle-income countries,2501224440.0
+Libya,Upper-middle-income countries,2489879486.0
+Norway,High-income countries,2377528360.0
+Singapore,High-income countries,2247705307.8
+Ireland,High-income countries,2141674180.0
+Syria,Low-income countries,2055277242.1
+Morocco,Lower-middle-income countries,2007407316.3
+Bangladesh,Lower-middle-income countries,2000402280.0
+Peru,Upper-middle-income countries,1961637308.5
+New Zealand,High-income countries,1766462110.0
+Hong Kong,High-income countries,1750065112.0
+Cuba,Upper-middle-income countries,1706999564.0
+Oman,High-income countries,1673352577.5
+Estonia,High-income countries,1565041413.0
+Trinidad and Tobago,High-income countries,1521411704.0
+Lithuania,High-income countries,1503787752.0
+Ecuador,Upper-middle-income countries,1369261515.0
+Moldova,Upper-middle-income countries,1252871347.0
+Croatia,High-income countries,1142001334.5
+Bahrain,High-income countries,1066095290.56
+Tunisia,Lower-middle-income countries,1064757670.0
+Bosnia and Herzegovina,Upper-middle-income countries,1004080649.0
+Latvia,High-income countries,912476709.5
+Slovenia,High-income countries,878855243.0
+Dominican Republic,Upper-middle-income countries,867664992.06
+Mongolia,Upper-middle-income countries,861451666.7
+Kyrgyzstan,Lower-middle-income countries,824813866.0
+Lebanon,Lower-middle-income countries,793463985.6
+Jordan,Lower-middle-income countries,793394273.44
+Luxembourg,High-income countries,782816315.5
+Angola,Lower-middle-income countries,739587699.0
+Zimbabwe,Lower-middle-income countries,739322078.0
+Yemen,Low-income countries,708031048.0
+Myanmar,Lower-middle-income countries,682267808.7
+Bolivia,Lower-middle-income countries,636555846.86
+Georgia,Upper-middle-income countries,624813823.2
+Sri Lanka,Lower-middle-income countries,567871515.5
+Kenya,Lower-middle-income countries,551307535.2
+Curacao,High-income countries,531973554.8
+Sudan,Low-income countries,517016675.2
+North Macedonia,Upper-middle-income countries,515989789.59999996
+Guatemala,Upper-middle-income countries,515026072.4
+Jamaica,Upper-middle-income countries,485201655.7
+Tajikistan,Lower-middle-income countries,484351783.4
+Ghana,Lower-middle-income countries,426535769.56
+Uruguay,High-income countries,401420477.6
+Cote d'Ivoire,Lower-middle-income countries,400110940.3
+Brunei,High-income countries,395255379.6
+Armenia,Upper-middle-income countries,384159510.8
+Panama,High-income countries,360111932.2
+Tanzania,Lower-middle-income countries,344851325.84000003
+Ethiopia,,330188492.94
+Cyprus,High-income countries,321552409.2
+Honduras,Lower-middle-income countries,309790125.5
+Cameroon,Lower-middle-income countries,309245400.99
+Gabon,Upper-middle-income countries,307084952.94
+Zambia,Lower-middle-income countries,300838746.2
+Albania,Upper-middle-income countries,300771462.93000007
+Senegal,Lower-middle-income countries,300599305.0
+Costa Rica,High-income countries,284164997.34000003
+El Salvador,Upper-middle-income countries,264470422.0
+Cambodia,Lower-middle-income countries,251610180.5
+Laos,Lower-middle-income countries,243007545.98
+Afghanistan,Low-income countries,242620779.44
+Democratic Republic of Congo,Low-income countries,233538096.2
+Nepal,Lower-middle-income countries,232095904.20999998
+Mozambique,Low-income countries,210155654.54
+Papua New Guinea,Lower-middle-income countries,209709001.37
+Paraguay,Upper-middle-income countries,208430250.27
+Nicaragua,Lower-middle-income countries,197282851.9
+Congo,Lower-middle-income countries,191077390.09
+Botswana,Upper-middle-income countries,184335767.8
+Bahamas,High-income countries,180559856.61
+New Caledonia,High-income countries,171768780.0
+Iceland,High-income countries,166439370.0
+Equatorial Guinea,Upper-middle-income countries,163383554.0
+Mauritius,Upper-middle-income countries,133211242.02000001
+Uganda,Low-income countries,131383517.06
+Suriname,Upper-middle-income countries,128759798.80000001
+Benin,Lower-middle-income countries,128382442.03
+Montenegro,Upper-middle-income countries,117758087.19999999
+Guyana,High-income countries,117341501.07
+Madagascar,Low-income countries,112620829.98
+Malta,High-income countries,111222644.92
+Guinea,Lower-middle-income countries,105935837.26
+Mali,Low-income countries,100196259.97
+Mauritania,Lower-middle-income countries,99863289.97
+Burkina Faso,Low-income countries,95789748.97
+Haiti,Lower-middle-income countries,88552576.96
+Namibia,Lower-middle-income countries,87199978.0
+Palestine,Lower-middle-income countries,77991038.03999999
+Togo,Low-income countries,76630871.12
+Aruba,High-income countries,75768547.0
+Lesotho,Lower-middle-income countries,72330311.8
+Barbados,High-income countries,63831039.17
+Sint Maarten (Dutch part),High-income countries,62223061.09
+Niger,Low-income countries,61507007.94
+Malawi,Low-income countries,57556699.97
+Macao,High-income countries,57529056.11
+Fiji,Upper-middle-income countries,54066318.06
+Liberia,Low-income countries,52520881.11
+Chad,Low-income countries,51343090.0
+South Sudan,Low-income countries,45530779.0
+Eswatini,Lower-middle-income countries,44611948.059999995
+Sierra Leone,Low-income countries,42619707.980000004
+Somalia,Low-income countries,41932205.940000005
+Rwanda,Low-income countries,37315956.97
+Greenland,High-income countries,35194423.879999995
+French Polynesia,High-income countries,35019527.0
+Faroe Islands,High-income countries,33661376.97
+Maldives,Upper-middle-income countries,33654080.0
+Bermuda,High-income countries,31024972.980000004
+Bhutan,Lower-middle-income countries,29797134.936
+Antigua and Barbuda,High-income countries,26920106.99
+Belize,Upper-middle-income countries,22517781.06
+Djibouti,Lower-middle-income countries,21120863.0
+Eritrea,Low-income countries,19034070.97
+Gambia,Low-income countries,17676942.97
+Cape Verde,Upper-middle-income countries,16916392.0
+Burundi,Low-income countries,16687724.01
+Andorra,High-income countries,16654968.969999999
+Saint Lucia,Upper-middle-income countries,16455216.98
+Seychelles,High-income countries,16113488.0
+Central African Republic,Low-income countries,12340505.034
+East Timor,Lower-middle-income countries,12137212.0
+Solomon Islands,Lower-middle-income countries,11609681.02
+Palau,High-income countries,11398726.98
+Bonaire Sint Eustatius and Saba,,10627352.01
+Liechtenstein,High-income countries,9960540.0
+Grenada,Upper-middle-income countries,9648769.02
+Guinea-Bissau,Low-income countries,8285323.02
+Saint Kitts and Nevis,High-income countries,8034820.0600000005
+Saint Vincent and the Grenadines,Upper-middle-income countries,7966634.01
+Samoa,Upper-middle-income countries,7769591.0
+Turks and Caicos Islands,High-income countries,7605506.98
+Comoros,Lower-middle-income countries,7513499.0
+British Virgin Islands,High-income countries,6261173.01
+Vanuatu,Lower-middle-income countries,5546938.0
+Dominica,Upper-middle-income countries,5494298.0
+Nauru,High-income countries,5074183.0
+Tonga,Upper-middle-income countries,4922376.01
+Micronesia (country),Lower-middle-income countries,4858168.02
+Sao Tome and Principe,Lower-middle-income countries,4015233.01
+Marshall Islands,Upper-middle-income countries,4008370.0199999996
+Saint Pierre and Miquelon,,3895596.0
+Anguilla,,3588292.02
+Cook Islands,,2684824.0
+Kiribati,Lower-middle-income countries,2329151.0
+Montserrat,,1678991.0
+Christmas Island,,1330032.0
+Wallis and Futuna,,865762.0
+Saint Helena,,421737.0
+Tuvalu,Upper-middle-income countries,297180.0
+Niue,,286056.0
+Antarctica,,153888.0
